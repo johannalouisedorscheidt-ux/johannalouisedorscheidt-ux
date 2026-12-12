@@ -32,6 +32,14 @@ I also explored JavaScript before starting my current education, working on smal
 - **JavaScript Events** – Projects exploring JavaScript events.
 - **Web Projects** – Practical web development exercises.
 
+### ☕ Java – Current Education
+
+As part of my current education, I've worked with Java and developed several practical projects.
+
+- **Kontoappen** – A Java project involving account management.
+- **Hunddagiset** – A dog daycare management app for managing dogs and their information, developed using both Java and Kotlin.
+- **Bankomaten** – An ATM simulation where users can check their balance, withdraw money, make deposits and calculate interest.
+
 ### 📱 Kotlin & Android Development – Current Education
 
 During my current education in Mobile Application Development, I've started exploring Kotlin and native Android development.
